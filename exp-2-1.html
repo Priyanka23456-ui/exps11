@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 2.1 - Live Character Counter</title>
+    <link rel="stylesheet" href="styles/exp-2-1.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔤 Experiment 2.1: Live Character Counter</h1>
+            <p>Type below to see real-time character and word counting in action</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <label for="textInput">Enter Your Text:</label>
+                <textarea id="textInput" placeholder="Type your text here..."></textarea>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Characters</h3>
+                    <div class="number" id="charCount">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Words</h3>
+                    <div class="number" id="wordCount">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Lines</h3>
+                    <div class="number" id="lineCount">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Paragraphs</h3>
+                    <div class="number" id="paraCount">0</div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button onclick="clearText()">Clear Text</button>
+                <button onclick="copyStats()">Copy Stats</button>
+            </div>
+
+            <div class="info-section">
+                <h3>📝 How It Works:</h3>
+                <ul>
+                    <li><strong>Characters:</strong> Total number of all characters including spaces and punctuation</li>
+                    <li><strong>Words:</strong> Count of individual words separated by spaces</li>
+                    <li><strong>Lines:</strong> Number of line breaks in the text</li>
+                    <li><strong>Paragraphs:</strong> Number of paragraphs (separated by empty lines)</li>
+                </ul>
+            </div>
+
+            <a href="index.html" class="back-link">← Back to Experiments</a>
+        </div>
+    </div>
+
+    <script src="scripts/exp-2-1.js"></script>
+</body>
+</html>

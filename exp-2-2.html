@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 2.2 - Dynamic Product Filter</title>
+    <link rel="stylesheet" href="styles/exp-2-2.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛍️ Experiment 2.2: Dynamic Product Filter</h1>
+            <p>Filter products by category, price, and search term</p>
+        </header>
+
+        <div class="content-wrapper">
+            <div class="filters-section">
+                <h2>Filters</h2>
+                
+                <div class="filter-group">
+                    <label for="searchInput">🔍 Search Products:</label>
+                    <input type="text" id="searchInput" placeholder="Search by product name...">
+                </div>
+
+                <div class="filter-group">
+                    <label>📂 Category:</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="cat-electronics" class="category-filter" value="Electronics">
+                            <label for="cat-electronics">Electronics</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="cat-fashion" class="category-filter" value="Fashion">
+                            <label for="cat-fashion">Fashion</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="cat-home" class="category-filter" value="Home">
+                            <label for="cat-home">Home & Garden</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="cat-sports" class="category-filter" value="Sports">
+                            <label for="cat-sports">Sports</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>💰 Price Range:</label>
+                    <div class="price-range-container">
+                        <span class="price-label">Min:</span>
+                        <input type="number" id="minPrice" placeholder="0" min="0">
+                    </div>
+                    <div class="price-range-container">
+                        <span class="price-label">Max:</span>
+                        <input type="number" id="maxPrice" placeholder="1000" min="0">
+                    </div>
+                </div>
+
+                <div class="filter-buttons">
+                    <button onclick="applyFilters()">🔍 Apply Filters</button>
+                    <button class="reset-btn" onclick="resetFilters()">↻ Reset Filters</button>
+                </div>
+            </div>
+
+            <div class="products-section">
+                <h2>Product Catalog</h2>
+                <div class="product-count">
+                    Showing <span id="resultCount">0</span> products
+                </div>
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be inserted here -->
+                </div>
+                <div id="noProducts" class="no-products" style="display: none;">
+                    No products match your filters. Try adjusting your criteria.
+                </div>
+            </div>
+
+            <a href="index.html" class="back-link">← Back to Experiments</a>
+        </div>
+    </div>
+
+    <script src="scripts/exp-2-2.js"></script>
+</body>
+</html>
